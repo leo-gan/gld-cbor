@@ -1,5 +1,7 @@
 # mojo-cbor
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-cbor is a [CBOR](https://en.wikipedia.org/wiki/CBOR) serializer written in
 [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap libcbor or any other C, C++, or Rust CBOR library.
